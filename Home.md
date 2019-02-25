@@ -3,7 +3,7 @@ Welcome to the C_ARM_NXP-LPC4337 wiki!
  * Date: 2019-02-13
  * ing. Cesar Cruz
  * Código desarrollado haciendo uso de la libreria Sapi
- * desarrollo en baremetal de una maquina de estados para un antirebote
+ * desarrollo en baremetal de una maquina de estados para un antirebote y cambio de estado de LED
  * implementado en un ARM Cortex M4 NXP LPC4337, placa eduCIAA
  */
 
